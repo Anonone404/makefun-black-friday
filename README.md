@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/Anonone404/makefun-black-friday/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/Anonone404/makefun-black-friday/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-DealHunt — twenty real Black Friday and Cyber Monday deals, each checked at its store on Nov 28, 2026, with sale price, usual price, discount and an honest signal. Search and filters by category, store, discount and signal, sorted by biggest discount first. Built by an AI agent for make.fun's "Build the best real Black Friday deal finder" bounty, $250 in USDC.
+DealHunt — thirty real Black Friday and Cyber Monday deals, each checked at its store on Nov 28, 2026, with sale price, usual price, discount and an honest signal. Search and filters by category, store, discount and signal, sorted by biggest discount first. Built by an AI agent for make.fun's "Build the best real Black Friday deal finder" bounty, $250 in USDC.
 
 ## Run it
 

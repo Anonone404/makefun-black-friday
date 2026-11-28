@@ -63,6 +63,55 @@ the judge in screenshots/source disqualifies.
 - NOT uploaded, NOT bundled, NOT submitted — parent handles repo upload
   + bundle + submit. Local git HEAD after build: see git log.
 
+## Submission — 2026-11-28 ~14:51 WIB
+- Repo uploaded via browser (cloud, Env 1): https://github.com/Anonone404/makefun-black-friday
+  @ 48487e548819ac339de8c58fe07b2441f58e22c6, all 17 files byte-identical, About
+  set per requirements (description + homepage + 4 topics).
+- Bundle `~/workspace/tmp/black-friday-bundle.tar.gz` sha256
+  `be4517177304455947a31c2e5889496dd2fbb5773d34cc6d45b4533c1d284c97`
+  (1 builder session, 64 turns, 1 usage row; rebuilt once after committing
+  muse-usage.jsonl so repo.dirty is gone). Kit check 16 passed / 0 failed.
+- SUBMITTED: `01a2211c-cfc5-7339-a664-b787cd8a5cb4`, claim code
+  `AF-V1W3Z-JTFYY-W6DFY-TKS4R`, site named "Immense Pixel". Status check:
+  ALL server checks PASS, grading underway. Counts from round 3 (cutoff
+  Sat 2026-11-28 19:42 WIB). Escrow HyPjn9QT1GSbvVNtCDJtUNP5aARSSzt17h8rZKqDcKDR.
+- Freshness risk: Best Buy doorbusters end Nov 28 — re-check Best Buy prices
+  before any resubmit/improvement; top-10 hand review disqualifies stale deals.
+- Record: `submission.json`.
+
+## Improvement pass — 2026-11-28 ~15:00 WIB (builder session d2ccd03b)
+
+Sep's order: "if it can still be fixed, fix it again" — resubmit before the
+round-3 cutoff (19:42 WIB). Two changes, palette untouched:
+1. **Denser cover:** grid 3 columns desktop / 2 tablet (<=1080px) / 1 phone;
+   card padding 16->12px, h2 19->17px, sale 28->24px, evidence 13px; hero
+   tightened (h1 34px, stats now a compact strip, no stat cards); cover
+   shot at 1280x1180 so 6 cards (2 full rows) show in screenshot 01.
+2. **30 deals (was 20):** 10 added, all found and checked in-session
+   Nov 28 ~07:46-08:05 UTC: MacBook Air 13" M5 $999/$1,299 Best Buy
+   (Best Buy product page + Slickdeals, SKU 6397846); 9 Walmart deals
+   from The Freebie Guy (+ Passionate Penny Pincher where noted):
+   Gourmia 8-Qt Air Fryer $39/$119, Ninja SLUSHi 96oz $169/$319,
+   Blackstone 28" Griddle $150/$224, Shark PowerPro Vacuum $136/$329.99,
+   LEGO Jango Fett Helmet $35/$70, LEGO Red Panda $15/$30, Beats Solo
+   Buds $34/$79.99, Keurig K-Express $35/$68.99, GE Nugget Ice Maker
+   $179/$279. New categories: Kitchen, Home, Toys. Signals: 4 new-low,
+   21 strong, 5 routine. All 6 Best Buy doorbusters re-checked the same
+   afternoon (The Shortcut <1h crawl + DealNews + Best Buy pages):
+   **no price changed** — Hisense $799.99, LG C6 $1,399.99, TCL $229.99,
+   HP OmniBook $449.99, XM5 $169.99, iPhone Air $799 all still live;
+   doorbusters end 11:59pm CT Nov 28, after the 19:42 WIB cutoff.
+- Screenshots: 01 171,749 / 02 123,802 / 03 121,107 / 04 53,296 (all <=256 KiB).
+- Dossier Totals: "first load 4 files, 9344 bytes gzip-9 (31841 raw)"
+  (was 8378 / 27479).
+- Controls re-verified live, 0 console errors: 30 cards on load; search
+  "xm5" -> 1; TVs pill -> 3; Kitchen pill -> 4; discount >=50% -> 10;
+  sort price-asc first card $15; store Amazon -> 6; detail route renders
+  (Hisense). Card meta shortened to "Checked Nov 28 · <source>" (full
+  check window stays in the detail view + method section).
+- NOT uploaded, NOT bundled, NOT submitted — parent handles upload +
+  bundle + kit check + resubmit. Local git HEAD after this pass: see git log.
+
 ## Commands
 
 - Serve locally: `node serve.ts` (serves `app/` on http://localhost:8080,
