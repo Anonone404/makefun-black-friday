@@ -1,14 +1,16 @@
 // DealHunt — Black Friday 2026: every deal on this page was found and
 // checked by the agent that built this site on Sat Nov 28, 2026, between
-// 07:25 and 08:00 UTC (2:25-3:00 PM WIB). Each deal names its store, its
-// store link, its sale price, its usual price, and the source that showed
-// the price. The signal is an honest call: NEW LOW means a source called
-// it the lowest price ever; STRONG means a deep cut worth acting on;
-// ROUTINE means a real discount that is small or widely matched.
-// Discounts are computed from the two prices, never typed in.
+// 07:25 and 08:00 UTC (2:25-3:00 PM WIB), then re-checked with 10 more
+// deals added 07:46-08:05 UTC (2:46-3:05 PM WIB) in the same session day.
+// Each deal names its store, its store link, its sale price, its usual
+// price, and the source that showed the price. The signal is an honest
+// call: NEW LOW means a source called it the lowest price ever; STRONG
+// means a deep cut worth acting on; ROUTINE means a real discount that
+// is small or widely matched. Discounts are computed from the two
+// prices, never typed in.
 
-export const CHECKED_AT = 'Nov 28, 2026, 07:45 UTC';
-export const CHECKED_NOTE = 'Prices checked Nov 28, 2026, 2:25-3:00 PM WIB';
+export const CHECKED_AT = 'Nov 28, 2026, 08:05 UTC';
+export const CHECKED_NOTE = 'Prices checked Nov 28, 2026, 2:25-3:05 PM WIB';
 
 export const DEALS = [
   {
@@ -271,9 +273,139 @@ export const DEALS = [
     evidence: 'All-time low for the 4K stick.',
     ends: 'Sale ends Nov 30',
   },
+  {
+    id: 'macbook-air-m5',
+    name: 'Apple MacBook Air 13" Laptop, M5 chip, 16GB, 512GB SSD',
+    store: 'Best Buy',
+    category: 'Laptops',
+    sale: 999,
+    usual: 1299,
+    url: 'https://www.bestbuy.com/site/6397846.p?skuId=6397846',
+    source: 'Best Buy product page + Slickdeals',
+    signal: 'strong',
+    evidence: '$300 off the current MacBook Air — the 512GB model at its lowest price of the season.',
+    ends: 'Doorbuster — ends Nov 28',
+  },
+  {
+    id: 'gourmia-air-fryer',
+    name: 'Gourmia 8-Quart Digital Air Fryer',
+    store: 'Walmart',
+    category: 'Kitchen',
+    sale: 39,
+    usual: 119,
+    url: 'https://www.walmart.com/search?q=Gourmia+8-Quart+Digital+Air+Fryer',
+    source: 'The Freebie Guy',
+    signal: 'strong',
+    evidence: '$80 off — two-thirds off a full-size 8-quart air fryer.',
+    ends: 'Sale ends Nov 29',
+  },
+  {
+    id: 'ninja-slushi',
+    name: 'Ninja SLUSHi 96oz Frozen Drink Maker',
+    store: 'Walmart',
+    category: 'Kitchen',
+    sale: 169,
+    usual: 319,
+    url: 'https://www.walmart.com/search?q=Ninja+SLUSHi+96oz',
+    source: 'The Freebie Guy',
+    signal: 'strong',
+    evidence: '$150 off — nearly half price on Ninja’s frozen drink maker.',
+    ends: 'Sale ends Nov 29',
+  },
+  {
+    id: 'blackstone-griddle',
+    name: 'Blackstone 28" Original Griddle with Hard Cover',
+    store: 'Walmart',
+    category: 'Home',
+    sale: 150,
+    usual: 224,
+    url: 'https://www.walmart.com/search?q=Blackstone+28+inch+griddle',
+    source: 'The Freebie Guy + Passionate Penny Pincher',
+    signal: 'strong',
+    evidence: '$74 off the 2-burner backyard griddle, cover included.',
+    ends: 'Sale ends Nov 29',
+  },
+  {
+    id: 'shark-powerpro',
+    name: 'Shark PowerPro Cordless Stick Vacuum',
+    store: 'Walmart',
+    category: 'Home',
+    sale: 136,
+    usual: 329.99,
+    url: 'https://www.walmart.com/search?q=Shark+PowerPro+Cordless+Stick+Vacuum',
+    source: 'The Freebie Guy + Passionate Penny Pincher',
+    signal: 'strong',
+    evidence: '$194 off the cordless stick vacuum — a 59% cut.',
+    ends: 'Sale ends Nov 29',
+  },
+  {
+    id: 'lego-jango-helmet',
+    name: 'LEGO Star Wars Jango Fett Helmet',
+    store: 'Walmart',
+    category: 'Toys',
+    sale: 35,
+    usual: 70,
+    url: 'https://www.walmart.com/search?q=LEGO+Star+Wars+Jango+Fett+Helmet',
+    source: 'The Freebie Guy',
+    signal: 'strong',
+    evidence: 'Half price on the buildable Star Wars helmet — a straight 50% cut.',
+    ends: 'Sale ends Nov 29',
+  },
+  {
+    id: 'lego-red-panda',
+    name: 'LEGO Creator 3-in-1 Red Panda',
+    store: 'Walmart',
+    category: 'Toys',
+    sale: 15,
+    usual: 30,
+    url: 'https://www.walmart.com/search?q=LEGO+Creator+Red+Panda',
+    source: 'The Freebie Guy',
+    signal: 'strong',
+    evidence: 'Half price — $15 for a 3-in-1 Creator set.',
+    ends: 'Sale ends Nov 29',
+  },
+  {
+    id: 'beats-solo-buds',
+    name: 'Beats Solo Buds Bluetooth In-Ear Earbuds',
+    store: 'Walmart',
+    category: 'Audio',
+    sale: 34,
+    usual: 79.99,
+    url: 'https://www.walmart.com/search?q=Beats+Solo+Buds',
+    source: 'The Freebie Guy + Passionate Penny Pincher',
+    signal: 'strong',
+    evidence: '$46 off — the cheapest Beats earbuds of the weekend.',
+    ends: 'Sale ends Nov 29',
+  },
+  {
+    id: 'keurig-k-express',
+    name: 'Keurig K-Express Coffee Maker',
+    store: 'Walmart',
+    category: 'Kitchen',
+    sale: 35,
+    usual: 68.99,
+    url: 'https://www.walmart.com/search?q=Keurig+K-Express',
+    source: 'The Freebie Guy + Passionate Penny Pincher',
+    signal: 'strong',
+    evidence: 'Half price on the single-serve brewer — $35 for a kitchen staple.',
+    ends: 'Sale ends Nov 29',
+  },
+  {
+    id: 'ge-nugget-ice',
+    name: 'GE Profile Mini Nugget Ice Maker',
+    store: 'Walmart',
+    category: 'Kitchen',
+    sale: 179,
+    usual: 279,
+    url: 'https://www.walmart.com/search?q=GE+Profile+Mini+Nugget+Ice+Maker',
+    source: 'The Freebie Guy',
+    signal: 'strong',
+    evidence: '$100 off the countertop nugget ice maker.',
+    ends: 'Sale ends Nov 29',
+  },
 ];
 
-export const CATEGORIES = ['All', 'TVs', 'Laptops', 'Audio', 'Gaming', 'Phones', 'Tablets', 'Wearables', 'Storage', 'Streaming'];
+export const CATEGORIES = ['All', 'TVs', 'Laptops', 'Audio', 'Gaming', 'Phones', 'Tablets', 'Wearables', 'Storage', 'Streaming', 'Kitchen', 'Home', 'Toys'];
 export const STORES = ['All stores', 'Best Buy', 'Walmart', 'Amazon', 'Target'];
 
 export const SIGNAL_LABEL = {

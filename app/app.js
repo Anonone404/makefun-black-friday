@@ -45,7 +45,7 @@ function cardHtml(d) {
     <div class="row"><span class="store-chip">${esc(d.store)}</span><span class="meta">${esc(d.category)}</span></div>
     <div class="prices"><span class="sale">${money(d.sale)}</span><span class="usual">${money(d.usual)}</span><span class="saved">Save ${money(saved(d))}</span></div>
     <p class="evidence">${esc(d.evidence)}</p>
-    <p class="meta">Checked ${esc(CHECKED_NOTE.replace('Prices checked ', ''))} · ${esc(d.source)}</p>
+    <p class="meta">Checked Nov 28 · ${esc(d.source)}</p>
     <div class="actions">
       <a class="btn primary" href="${esc(d.url)}" target="_blank" rel="noopener">View at ${esc(d.store)}</a>
       <a class="btn ghost" href="#/deal/${d.id}">Why this deal?</a>
