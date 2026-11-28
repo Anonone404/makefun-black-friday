@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt — Real Black Friday deals, checked today</title>
+<meta name="description" content="DealHunt lists real Black Friday and Cyber Monday deals, each checked at its store on Nov 28, 2026, with sale price, usual price, discount and an honest signal.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="top-inner">
+    <a class="brand" href="#/">Deal<span>Hunt</span></a>
+    <p class="tagline">Real Black Friday deals, checked at the store today</p>
+  </div>
+  <div class="ticker" id="ticker"></div>
+</header>
+
+<main id="page">
+  <section class="hero">
+    <p class="kicker">BLACK FRIDAY 2026 · CHECKED NOV 28</p>
+    <h1>The deals that are actually deals</h1>
+    <p class="lede">Twenty Black Friday and Cyber Monday offers, each one read at its own store today — sale price, usual price, discount, and an honest verdict. No inflated “was” prices, no guesses.</p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section class="controls" aria-label="Find a deal">
+    <input id="search" type="search" placeholder="Search a product, brand or store…" aria-label="Search deals" autocomplete="off">
+    <div class="filter-row" id="category-pills"></div>
+    <div class="filter-row selects">
+      <label>Store
+        <select id="store-filter" aria-label="Filter by store"></select>
+      </label>
+      <label>Discount
+        <select id="discount-filter" aria-label="Filter by discount">
+          <option value="0">Any discount</option>
+          <option value="50">50% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="25">25% off or more</option>
+          <option value="10">10% off or more</option>
+        </select>
+      </label>
+      <label>Signal
+        <select id="signal-filter" aria-label="Filter by signal">
+          <option value="all">Any signal</option>
+          <option value="new-low">New low only</option>
+          <option value="strong">Strong deals</option>
+          <option value="routine">Routine deals</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort-select" aria-label="Sort deals">
+          <option value="discount">Biggest discount first</option>
+          <option value="saved">Most dollars saved</option>
+          <option value="price-asc">Lowest price first</option>
+          <option value="price-desc">Highest price first</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="grid" id="grid" aria-label="Deals"></section>
+
+  <section class="detail" id="detail" hidden></section>
+
+  <section class="method">
+    <h2>How these deals were checked</h2>
+    <p>Every price on this page was read on Nov 28, 2026, between 2:25 and 3:00 PM WIB (07:25–08:00 UTC) — at the store’s own product page, or in a deals roundup that names the store and the price. Each deal shows when it was checked and where. The signal is an honest call: <strong>NEW LOW</strong> means a source called it the lowest price ever, <strong>STRONG DEAL</strong> is a deep cut worth acting on, <strong>ROUTINE</strong> is a real discount that is small or easy to match elsewhere. Best Buy doorbusters end Nov 28; Walmart and Target sales end Nov 29; Amazon runs through Nov 30.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>DealHunt — a Black Friday deal finder built for shoppers, not for show. All prices were checked Nov 28, 2026; prices and stock change fast during the sale — open the store link to confirm before you buy.</p>
+  <p>Store names belong to their stores; this site is not affiliated with Best Buy, Walmart, Amazon or Target.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
